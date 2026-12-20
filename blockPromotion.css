@@ -1,6 +1,6 @@
 /* Fuck you Elon Musk. */
 
 /* 広告プロモーション非表示 */
-[data-testid="tweet"]:has(a[href*="twclid="]) {
-    display: none !important;
+div[role="article"][data-href]:has([id$="-attachments"] a[href*="twclid="]) {
+  display: none !important;
 }
